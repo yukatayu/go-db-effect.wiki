@@ -1,4 +1,4 @@
 # Golang Repository Generator
 
 ### Index
-* [concepts](concepts)
+* [基本概念](concepts)
