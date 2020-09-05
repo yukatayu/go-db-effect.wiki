@@ -1,4 +1,4 @@
 # Golang Repository Generator
 
 ### Index
-* [基本概念](concepts)
+* [設計と基礎概念](concepts)
